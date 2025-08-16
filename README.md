@@ -1,16 +1,30 @@
-## Hi there 👋
+# 🌸 Nil Deniz Çetinkaya
 
-<!--
-**reistek7/reistek7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **ŞBP 3. sınıf öğrencisi**  
+🎨 3D tasarım, modelleme ve görselleştirme alanlarına ilgi duyan bir öğrenci.  
+💡 Yaratıcı fikirleri dijital ortamda gerçeğe dönüştürmeyi seviyorum.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Şu an ne yapıyorum?
+- Üniversitede 3. sınıf eğitimime devam ediyorum.  
+- 3D tasarım ve dijital sanat alanında kendimi geliştiriyorum.  
+
+## 🌱 Öğrenmekte olduklarım
+- 3D modelleme ve animasyon teknikleri  
+- Grafik tasarım ve görselleştirme araçları  
+- Yeni yazılım ve tasarım teknolojileri  
+
+## 👯 İşbirliği yapmak istediğim alanlar
+- 3D tasarım ve modelleme projeleri  
+- Dijital sanat & yaratıcı tasarım çalışmaları  
+
+## 💬 Bana sorabilecekleriniz
+- 3D modelleme üzerine temel bilgiler  
+- Tasarım sürecinde ilham bulma yolları  
+- Eğitim ve öğrenci projeleri hakkında fikirler  
+
+
+
+---
+⚡ **Fun fact:** Tasarım yaparken en çok ilhamı günlük hayattan ve doğadan alıyorum 🌿  
